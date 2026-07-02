@@ -2,15 +2,16 @@
     margin: 0;
     padding: 0;
 }
+
 .navbar-toggler{
     color: white;
-}
+} 
 .navbar{
-  height: 15%;
-  border-bottom: 2px solid rgb(249, 247, 247);
-  margin-left: 8%;
-  margin-right: 8%;
-}
+  
+  /* border-bottom: 2px solid rgb(249, 247, 247); */
+  /* margin-left: 8%;
+  margin-right: 8%; */
+} 
 
 .nav-link{
     color: white !important;
@@ -18,24 +19,22 @@
     font-weight: 500;
     font-family: "Saira", sans-serif;
 }
- 
+
 
 .body{
-    background: url(image/ChatGPT\ Image\ Jun\ 28\,\ 2026\,\ 10_20_39\ AM.png);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    width: 100%;
-    /* background-blend-mode: multiply;   */
-    background-color: rgb(133, 130, 130);
-    height: 87vh;
-    background:linear-gradient(
-      to left,
-      rgb(8, 8, 8) 0%,
+    background-image: linear-gradient(
+      to right,
+      rgba(8, 8, 8, 1) 0%,
       rgba(0, 0, 0, 0.5) 30%,
       rgba(0, 0, 0, 0.1) 60%,
       rgba(0, 0, 0, 0) 100%
-    ),
+    ), url(https://bmw.scene7.com/is/image/BMW/BMW-USE26-Packshot-1:16to7?fmt=webp&wid=1504&hei=658);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    width: 100%;
+    min-height: 87vh;
+    height: auto;
 }
 
 .icon1{
@@ -96,66 +95,66 @@ p{
     padding:14px 35px;
 }
 
-.row{
-    /* height: 60vh; */
-    margin-top: 8% !important;
-    font-family:"Saira", sans-serif ;
-}
-.hi{
-    margin-left: 20% !important;
+.fx{
+  width:97% !important;
+  margin-left: 9px;
 }
 
-.box1{
-    margin-left: 6% !important;
-    width: 29% !important;
-}
-
-.box2{
-    width: 29% !important; 
-}
-
-.box3{
-     width: 29% !important;
-}
+/* font-family:"Saira", sans-serif ; */
 
 .body2{
-    background: url(https://bmw.scene7.com/is/image/BMW/BMW-SOC27-M-NK-DI26_000412828_V1_O_sRGB_BMW-M-Concept-NEUE-KLASSE-Social-Stills:3to1?fmt=webp&wid=1504&hei=501);
      background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     height: 65vh;
-     background:linear-gradient(
+     background-image:linear-gradient(
       to right,
       rgb(8, 8, 8) 0%,
       rgba(0, 0, 0, 0.5) 30%,
       rgba(0, 0, 0, 0.1) 60%,
       rgba(0, 0, 0, 0) 100%
-    ),
+      ), url(https://bmw.scene7.com/is/image/BMW/BMW-SOC27-M-NK-DI26_000412828_V1_O_sRGB_BMW-M-Concept-NEUE-KLASSE-Social-Stills:3to1?fmt=webp&wid=1504&hei=501);
+    
 }
 .text{
     margin-left: 8% !important;
 }
 .text .head{
    padding-top:10.8% !important;
-   font-size: 40px !important;
+   font-size: 40px !important; 
 }
  
 
 .body3{
-    background: url(https://bmw.scene7.com/is/image/BMW/DI23_000188971-3:3to1?fmt=webp&wid=1504&hei=501);
      background-repeat: no-repeat;
-    background-position: center;
+    background-position: center; 
     background-size: cover;
     height: 65vh;
     margin-top: 40px;
-     background:linear-gradient(
+     background-image:linear-gradient(
       to right,
       rgb(8, 8, 8) 0%,
       rgba(0, 0, 0, 0.5) 30%,
       rgba(0, 0, 0, 0.1) 60%,
       rgba(0, 0, 0, 0) 100%
-    ),
+       ), url(https://bmw.scene7.com/is/image/BMW/DI23_000188971-3:3to1?fmt=webp&wid=1504&hei=501);
+   
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .fav{
     padding-top:11.5% !important;
@@ -182,31 +181,11 @@ p{
      color: black;
 }
 
-
-.bluh{
-    margin-left: 17% !important;
-}
-
-.blush{
-     margin-left: 8% !important;
-     margin-right: 8% !important;
-}
-
-.blush .paray{
-    /* font-weight: 700; */
-    
-    font-size: 30px;
-}
-
-
-
-
 .footer-link{
-    text-decoration:none;
+    text-decoration:none !important;
     color:#111;
     display:block;
     margin-bottom:15px;
-    transition:.3s;
 }
 
 .footer-link:hover{
