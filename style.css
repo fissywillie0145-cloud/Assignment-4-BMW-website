@@ -10,11 +10,16 @@ html,body{
 } 
 .navbar{
   
-  /* border-bottom: 2px solid rgb(249, 247, 247); */
-  /* margin-left: 8%;
-  margin-right: 8%; */
+   border-bottom: 1px solid rgb(249, 247, 247); 
+   margin-left: 8%;
+   margin-right: 8%;  
 } 
 
+@media (max-width: 768px) {
+    .navbar{
+        border-bottom: none !important; 
+    } 
+}
 .nav-link{
     color: white !important;
     /* font-size: 17px; */
